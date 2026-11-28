@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Add the deployed domain and sitemap URL after launch:
+# Sitemap: https://your-domain.example/sitemap.xml
